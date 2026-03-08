@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_timeline_items",
+  "info": { "name": "timeline-item", "icon": "circle" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "subtitle": { "type": "string" },
+    "description": { "type": "richtext" },
+    "media": { "type": "media", "multiple": false, "allowedTypes": ["images", "videos"] },
+    "date_label": { "type": "string" }
+  }
+}

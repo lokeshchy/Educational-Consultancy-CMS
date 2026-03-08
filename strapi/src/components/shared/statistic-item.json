@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_statistic_items",
+  "info": { "name": "statistic-item", "icon": "chart-line" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "value": { "type": "integer", "required": true },
+    "prefix": { "type": "string" },
+    "suffix": { "type": "string" }
+  }
+}

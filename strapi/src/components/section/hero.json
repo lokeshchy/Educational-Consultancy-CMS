@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_section_heroes",
+  "info": { "name": "hero", "icon": "tv", "description": "Hero section (expensive feel)" },
+  "options": {},
+  "attributes": {
+    "section_id": { "type": "string" },
+    "hidden": { "type": "boolean", "default": false },
+    "section_heading": { "type": "string" },
+    "section_subheading": { "type": "string" },
+    "background_style": { "type": "component", "repeatable": false, "component": "shared.background-style" },
+    "text_color_primary": { "type": "string" },
+    "text_color_secondary": { "type": "string" },
+    "accent_color": { "type": "string" },
+    "padding_top": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "padding_bottom": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "animation_on_scroll": { "type": "component", "repeatable": false, "component": "shared.animation-on-scroll" },
+    "enable_glassmorphism": { "type": "boolean", "default": false },
+    "enable_neumorphism": { "type": "boolean", "default": false },
+    "enable_subtle_3d_effects": { "type": "boolean", "default": false },
+    "enable_micro_interactions": { "type": "boolean", "default": false },
+    "enable_snap_scrolling": { "type": "boolean", "default": false },
+    "main_heading": { "type": "richtext", "required": true },
+    "tagline": { "type": "richtext" },
+    "media_type": { "type": "enumeration", "enum": ["image", "video"], "required": true },
+    "media_file": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images", "videos"] },
+    "call_to_action_text": { "type": "string" },
+    "call_to_action_url": { "type": "string" },
+    "fullscreen_background_enabled": { "type": "boolean", "default": true },
+    "overlay_style": { "type": "enumeration", "enum": ["none", "glassmorphism_blur", "dark_transparent_gradient"] },
+    "enable_parallax_effect": { "type": "boolean", "default": false },
+    "enable_scroll_triggered_transition": { "type": "boolean", "default": false }
+  }
+}

@@ -1,0 +1,31 @@
+# Copy to .env and fill values.
+# Database (use postgres for production / Docker)
+DATABASE_CLIENT=postgres
+DATABASE_HOST=localhost
+DATABASE_PORT=5432
+DATABASE_NAME=strapi
+DATABASE_USERNAME=strapi
+DATABASE_PASSWORD=strapi
+DATABASE_SSL=false
+
+# For local dev without Docker, use SQLite:
+# DATABASE_CLIENT=sqlite
+# DATABASE_FILENAME=.tmp/data.db
+
+# Server
+HOST=0.0.0.0
+PORT=1337
+STRAPI_URL=http://localhost:1337
+ADMIN_URL=/admin
+
+# Security — use strong random values in production (e.g. openssl rand -base64 32)
+# Admin panel auth: JWT signed with this secret
+ADMIN_JWT_SECRET=change-me
+# Used when creating API Tokens in Admin → Settings → API Tokens
+API_TOKEN_SALT=change-me
+# Transfer token salt
+TRANSFER_TOKEN_SALT=change-me
+# JWT for front-end users (Users & Permissions plugin) if you use login/register
+JWT_SECRET=change-me
+# App-level encryption keys (comma-separated)
+APP_KEYS=key1,key2

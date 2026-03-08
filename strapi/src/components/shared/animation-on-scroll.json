@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_animation_on_scrolls",
+  "info": { "name": "animation-on-scroll", "icon": "magic", "description": "Scroll-triggered animation options" },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": ["none", "fade_in", "slide_left", "slide_right", "scale_up", "zoom_in_blur"],
+      "default": "none"
+    },
+    "duration": { "type": "integer", "default": 600 },
+    "delay": { "type": "integer", "default": 0 },
+    "easing": {
+      "type": "enumeration",
+      "enum": ["ease_in_out", "ease_in", "ease_out", "linear"],
+      "default": "ease_in_out"
+    },
+    "play_once": { "type": "boolean", "default": true }
+  }
+}

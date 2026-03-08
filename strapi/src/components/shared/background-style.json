@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_background_styles",
+  "info": { "name": "background-style", "icon": "paint-brush", "description": "Per-section background (gradient, video, noise, etc.)" },
+  "options": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": ["soft_gradient_mesh", "floating_blurred_shapes", "subtle_noise_texture", "dark_theme_glowing_accents", "plain_color", "blurred_video_loop", "none"],
+      "default": "none"
+    },
+    "color_start": { "type": "string" },
+    "color_end": { "type": "string" },
+    "noise_opacity": { "type": "float", "min": 0, "max": 1 },
+    "video_file": { "type": "media", "multiple": false, "required": false, "allowedTypes": ["videos"] }
+  }
+}

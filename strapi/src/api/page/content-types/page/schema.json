@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": { "singularName": "page", "pluralName": "pages", "displayName": "Page", "description": "Dynamic page builder - one entry per page (home, about-us, etc.)" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "slug": { "type": "string", "required": true, "unique": true },
+    "seo_meta_title": { "type": "string", "maxLength": 60 },
+    "seo_meta_description": { "type": "string", "maxLength": 160 },
+    "page_sections": {
+      "type": "dynamiczone",
+      "components": [
+        "section.hero",
+        "section.rich-text-content",
+        "section.media-gallery",
+        "section.service-grid",
+        "section.testimonial-carousel",
+        "section.university-grid",
+        "section.team-members",
+        "section.faq-accordion",
+        "section.call-to-action-block",
+        "section.blog-posts-grid",
+        "section.animated-statistics",
+        "section.custom-code",
+        "section.timeline",
+        "section.comparison-table",
+        "section.rich-text-with-image"
+      ]
+    }
+  }
+}

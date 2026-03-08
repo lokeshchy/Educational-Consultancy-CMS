@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_shared_benefit_items",
+  "info": { "name": "benefit-item", "icon": "check" },
+  "options": {},
+  "attributes": {
+    "benefit_text": { "type": "text", "required": true },
+    "icon": { "type": "media", "multiple": false, "allowedTypes": ["images", "files"] }
+  }
+}

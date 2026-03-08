@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_shared_expertise_areas",
+  "info": { "name": "expertise-area", "icon": "star" },
+  "options": {},
+  "attributes": {
+    "area": { "type": "string" }
+  }
+}

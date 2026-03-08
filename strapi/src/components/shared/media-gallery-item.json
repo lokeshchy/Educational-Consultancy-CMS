@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_shared_media_gallery_items",
+  "info": { "name": "media-gallery-item", "icon": "image" },
+  "options": {},
+  "attributes": {
+    "media_type": { "type": "enumeration", "enum": ["image", "video"], "required": true },
+    "media_file": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images", "videos"] },
+    "caption": { "type": "string" }
+  }
+}

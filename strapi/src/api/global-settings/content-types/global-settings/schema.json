@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_settings",
+  "info": {
+    "singularName": "global-settings",
+    "pluralName": "globalsettings",
+    "displayName": "Global Settings"
+  },
+  "options": {},
+  "pluginOptions": {},
+  "attributes": {
+    "site_name": { "type": "string", "required": true },
+    "logo_light_mode": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images", "files"] },
+    "logo_dark_mode": { "type": "media", "multiple": false, "allowedTypes": ["images", "files"] },
+    "contact_email": { "type": "string", "required": true },
+    "phone_number": { "type": "string", "required": true },
+    "office_address": { "type": "richtext" },
+    "social_media_links": { "type": "component", "repeatable": true, "component": "shared.social-link" },
+    "privacy_policy_page": { "type": "relation", "relation": "manyToOne", "target": "api::page.page" },
+    "terms_of_service_page": { "type": "relation", "relation": "manyToOne", "target": "api::page.page" },
+    "copyright_text": { "type": "string" }
+  }
+}

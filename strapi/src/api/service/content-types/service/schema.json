@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": { "singularName": "service", "pluralName": "services", "displayName": "Service" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "name", "required": true },
+    "icon": { "type": "media", "multiple": false, "allowedTypes": ["images", "files"] },
+    "short_description": { "type": "string", "maxLength": 200, "required": true },
+    "full_description": { "type": "richtext", "required": true },
+    "benefits_list": { "type": "component", "repeatable": true, "component": "shared.benefit-item" },
+    "target_audience": { "type": "string" },
+    "call_to_action_text": { "type": "string" },
+    "call_to_action_url": { "type": "string" },
+    "featured_on_homepage": { "type": "boolean", "default": false },
+    "seo_meta_title": { "type": "string", "maxLength": 60 },
+    "seo_meta_description": { "type": "string", "maxLength": 160 }
+  }
+}

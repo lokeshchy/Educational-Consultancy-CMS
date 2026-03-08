@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_section_rich_text_contents",
+  "info": { "name": "rich-text-content", "icon": "file-alt" },
+  "options": {},
+  "attributes": {
+    "section_id": { "type": "string" },
+    "hidden": { "type": "boolean", "default": false },
+    "section_heading": { "type": "string" },
+    "section_subheading": { "type": "string" },
+    "background_style": { "type": "component", "repeatable": false, "component": "shared.background-style" },
+    "text_color_primary": { "type": "string" },
+    "text_color_secondary": { "type": "string" },
+    "accent_color": { "type": "string" },
+    "padding_top": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "padding_bottom": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "animation_on_scroll": { "type": "component", "repeatable": false, "component": "shared.animation-on-scroll" },
+    "enable_glassmorphism": { "type": "boolean", "default": false },
+    "enable_neumorphism": { "type": "boolean", "default": false },
+    "enable_subtle_3d_effects": { "type": "boolean", "default": false },
+    "enable_micro_interactions": { "type": "boolean", "default": false },
+    "enable_snap_scrolling": { "type": "boolean", "default": false },
+    "content": { "type": "richtext", "required": true },
+    "text_alignment": { "type": "enumeration", "enum": ["left", "center", "right"] },
+    "typography_style": { "type": "enumeration", "enum": ["large_bold_heading_thin_body", "standard"] }
+  }
+}

@@ -1,0 +1,11 @@
+.tmp
+.env
+.env.local
+.env.development
+.env.production
+# Other sensitive or temporary files
+node_modules
+dist
+.DS_Store
+npm-debug.log
+yarn-error.log

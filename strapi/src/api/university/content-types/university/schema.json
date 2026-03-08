@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "universities",
+  "info": { "singularName": "university", "pluralName": "universities", "displayName": "University" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "name", "required": true },
+    "logo": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images"] },
+    "cover_image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "location": { "type": "relation", "relation": "manyToOne", "target": "api::location.location", "required": true },
+    "website_url": { "type": "string", "required": true },
+    "description_short": { "type": "string", "maxLength": 200, "required": true },
+    "description_full": { "type": "richtext", "required": true },
+    "admission_requirements": { "type": "richtext" },
+    "application_deadlines": { "type": "richtext" },
+    "fee_structures": { "type": "component", "repeatable": true, "component": "shared.fee-structure-item" },
+    "scholarship_opportunities": { "type": "richtext" },
+    "key_programs_offered": { "type": "relation", "relation": "manyToMany", "target": "api::program.program", "inversedBy": "offered_by_universities" },
+    "related_testimonials": { "type": "relation", "relation": "oneToMany", "target": "api::testimonial.testimonial", "mappedBy": "related_university" },
+    "tags": { "type": "relation", "relation": "manyToMany", "target": "api::tag.tag" },
+    "featured_on_homepage": { "type": "boolean", "default": false },
+    "seo_meta_title": { "type": "string", "maxLength": 60 },
+    "seo_meta_description": { "type": "string", "maxLength": 160 }
+  }
+}

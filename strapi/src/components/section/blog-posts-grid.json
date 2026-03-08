@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_section_blog_posts_grids",
+  "info": { "name": "blog-posts-grid", "icon": "newspaper" },
+  "options": {},
+  "attributes": {
+    "section_id": { "type": "string" },
+    "hidden": { "type": "boolean", "default": false },
+    "section_heading": { "type": "string" },
+    "section_subheading": { "type": "string" },
+    "background_style": { "type": "component", "repeatable": false, "component": "shared.background-style" },
+    "text_color_primary": { "type": "string" },
+    "text_color_secondary": { "type": "string" },
+    "accent_color": { "type": "string" },
+    "padding_top": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "padding_bottom": { "type": "enumeration", "enum": ["none", "sm", "md", "lg", "xl", "2xl", "3xl"] },
+    "animation_on_scroll": { "type": "component", "repeatable": false, "component": "shared.animation-on-scroll" },
+    "enable_glassmorphism": { "type": "boolean", "default": false },
+    "enable_neumorphism": { "type": "boolean", "default": false },
+    "enable_subtle_3d_effects": { "type": "boolean", "default": false },
+    "enable_micro_interactions": { "type": "boolean", "default": false },
+    "enable_snap_scrolling": { "type": "boolean", "default": false },
+    "display_limit": { "type": "integer" },
+    "categories_to_filter": { "type": "relation", "relation": "manyToMany", "target": "api::category.category" },
+    "link_to_blog_page_text": { "type": "string" },
+    "link_to_blog_page_url": { "type": "string" },
+    "card_hover_effect": { "type": "enumeration", "enum": ["none", "zoom_reveal_button", "slideshow_on_hover", "tilt_on_hover_3d"] }
+  }
+}

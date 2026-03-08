@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_shared_carousel_settings",
+  "info": { "name": "carousel-settings", "icon": "clone" },
+  "options": {},
+  "attributes": {
+    "auto_slide_enabled": { "type": "boolean", "default": true },
+    "fade_animation": { "type": "boolean", "default": false },
+    "show_progress_bar": { "type": "boolean", "default": true },
+    "drag_swipe_enabled": { "type": "boolean", "default": true }
+  }
+}

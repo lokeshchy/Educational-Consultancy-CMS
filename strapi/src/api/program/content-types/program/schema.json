@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "programs",
+  "info": { "singularName": "program", "pluralName": "programs", "displayName": "Program" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true },
+    "slug": { "type": "uid", "targetField": "name", "required": true },
+    "description": { "type": "richtext", "required": true },
+    "duration_in_years": { "type": "float" },
+    "degree_level": {
+      "type": "enumeration",
+      "enum": ["Undergraduate", "Postgraduate", "Doctorate", "Executive Education"],
+      "required": true
+    },
+    "offered_by_universities": { "type": "relation", "relation": "manyToMany", "target": "api::university.university", "mappedBy": "key_programs_offered", "description": "Universities offering this program" },
+    "career_outlook": { "type": "richtext" },
+    "seo_meta_title": { "type": "string" },
+    "seo_meta_description": { "type": "string", "maxLength": 160 }
+  }
+}

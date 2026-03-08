@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "testimonials",
+  "info": { "singularName": "testimonial", "pluralName": "testimonials", "displayName": "Testimonial / Success Story" },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": { "type": "uid", "targetField": "author_name" },
+    "author_name": { "type": "string", "required": true },
+    "author_photo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "quote_content": { "type": "richtext", "required": true },
+    "program_accepted_into": { "type": "string", "required": true },
+    "consultancy_service_used": { "type": "relation", "relation": "manyToMany", "target": "api::service.service" },
+    "date_added": { "type": "date", "required": true },
+    "featured_on_homepage": { "type": "boolean", "default": false },
+    "related_university": { "type": "relation", "relation": "manyToOne", "target": "api::university.university", "inversedBy": "related_testimonials" },
+    "success_story_full_text": { "type": "richtext" },
+    "success_story_media_gallery": { "type": "component", "repeatable": true, "component": "shared.media-gallery-item" },
+    "seo_meta_title": { "type": "string" },
+    "seo_meta_description": { "type": "string", "maxLength": 160 }
+  }
+}
